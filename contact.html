@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List of Students</title>
+  <style>
+    /* โทนสีม่วงอ่อน + ขาว */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3e8ff; /* ม่วงอ่อน */
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #d8b4fe; /* ม่วงเข้มหน่อย */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #d8b4fe; /* ม่วงเข้มหน่อย */
+      color: white;
+    }
+
+    tr:hover {
+      background-color: #f3e8ff; /* ม่วงอ่อนเวลา hover */
+    }
+
+    @media (max-width: 600px) {
+      th, td {
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>List of Students</h1>
+  </header>
+
+  <div class="container">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Class</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Chaiwat Jamaree</td>
+          <td>21</td>
+          <td>Full Stack</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Nattapong</td>
+          <td>20</td>
+          <td>UI/UX</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Pimchanok</td>
+          <td>22</td>
+          <td>Data Science</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Thanakorn</td>
+          <td>21</td>
+          <td>AI Engineer</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
